@@ -1,11 +1,11 @@
 
 /* COLOUR PALETTE */
 :root {
-    --green: #27403c;
-    --cream: #e8dcc5;
-    --terracotta: #c98e70;
-    --gold: #d6b875;
-    --muted: #a9b7a6;
+    --green: #2D2D25;
+    --cream: #F1E0CE;
+    --terracotta: #B48954;
+    --gold: #B48954;
+    --muted: #D4C7B4;
 }
 
 /* RESET */
@@ -86,7 +86,7 @@ body {
     align-items: center;
     justify-content: center;
 
-    background: rgba(232, 220, 197, 0.06);
+    background: rgba(241, 224, 206, 0.06);
 
     color: var(--cream);
     font-family: Arial, sans-serif;
@@ -199,7 +199,7 @@ body {
     gap: 25px;
 
     background: var(--cream);
-    border: 1px solid rgba(39, 64, 60, 0.15);
+    border: 1px solid rgba(45, 45, 37, 0.15);
 
     /* Initial hidden state */
     opacity: 0;
@@ -523,8 +523,8 @@ h1 span {
 ================================= */
 
 .tutoring-intro {
-    background: #F0F1ED;
-    color: #27403C;
+    background: #F1E0CE;
+    color: #2D2D25;
 
     padding: 100px 9%;
     position: relative;
@@ -541,12 +541,12 @@ h1 span {
     right: -200px;
     top: -180px;
 
-    border: 1px solid rgba(39, 64, 60, 0.12);
+    border: 1px solid rgba(45, 45, 37, 0.12);
     border-radius: 50%;
 
     box-shadow:
-        0 0 0 35px rgba(39, 64, 60, 0.025),
-        0 0 0 70px rgba(39, 64, 60, 0.025);
+        0 0 0 35px rgba(45, 45, 37, 0.025),
+        0 0 0 70px rgba(45, 45, 37, 0.025);
 
     pointer-events: none;
 }
@@ -567,7 +567,7 @@ h1 span {
     font-size: 10px;
     letter-spacing: 3px;
 
-    color: #C98E70;
+    color: #B48954;
     margin-bottom: 22px;
 }
 
@@ -578,7 +578,7 @@ h1 span {
     font-weight: normal;
     line-height: 1.15;
 
-    color: #356D4B;
+    color: #854627;
     margin-bottom: 28px;
 }
 
@@ -588,7 +588,7 @@ h1 span {
     font-size: clamp(17px, 2vw, 22px);
     font-weight: bold;
 
-    color: #555F5A;
+    color: #2D2D25;
     line-height: 1.6;
 
     margin-bottom: 30px;
@@ -601,7 +601,7 @@ h1 span {
     font-size: 16px;
     line-height: 1.85;
 
-    color: #626963;
+    color: #2D2D25;
     margin-bottom: 25px;
 
     max-width: 1200px;
@@ -609,7 +609,7 @@ h1 span {
 
 /* EMPHASIS */
 .tutoring-intro strong {
-    color: #45534B;
+    color: #2D2D25;
     font-weight: 700;
 }
 
@@ -622,9 +622,9 @@ h1 span {
     margin-top: 12px;
     padding: 16px 22px;
 
-    border: 1px solid #27403C;
+    border: 1px solid #2D2D25;
 
-    color: #27403C;
+    color: #2D2D25;
     text-decoration: none;
 
     font-family: Arial, sans-serif;
@@ -636,12 +636,12 @@ h1 span {
 
 .intro-link span {
     font-size: 18px;
-    color: #C98E70;
+    color: #B48954;
 }
 
 .intro-link:hover {
-    background: #27403C;
-    color: #F0F1ED;
+    background: #2D2D25;
+    color: #F1E0CE;
     transform: translateY(-3px);
 }
 

@@ -1,13 +1,13 @@
 
 :root {
-    --forest: #27403c;
-    --green: #2d7046;
-    --cream: #e8dcc5;
-    --light: #f0f1ed;
-    --muted: #a9b7a6;
-    --terracotta: #c98e70;
-    --text: #414b43;
-    --line: rgba(39, 64, 60, 0.18);
+    --forest: #2D2D25;
+    --green: #854627;
+    --cream: #F1E0CE;
+    --light: #F1E0CE;
+    --muted: #D4C7B4;
+    --terracotta: #B48954;
+    --text: #2D2D25;
+    --line: rgba(45, 45, 37, 0.18);
 }
 
 * {
@@ -97,19 +97,6 @@ a {
     height: 2px;
     width: 100%;
     background: var(--cream);
-    transition: 0.3s ease;
-}
-
-#menu-toggle:checked + .menu-icon span:nth-child(1) {
-    transform: translateY(12px) rotate(45deg);
-}
-
-#menu-toggle:checked + .menu-icon span:nth-child(2) {
-    opacity: 0;
-}
-
-#menu-toggle:checked + .menu-icon span:nth-child(3) {
-    transform: translateY(-12px) rotate(-45deg);
 }
 
 
@@ -127,34 +114,19 @@ a {
     gap: 17px;
 
     background: var(--cream);
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 12px 25px rgba(45, 45, 37, 0.15);
 
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-
-    transform: translateY(-12px);
-    transition: 0.3s ease;
 }
 
 .mobile-nav a {
     color: var(--forest);
     font-size: 13px;
-    transition: 0.2s ease;
 }
 
 .mobile-nav a:hover {
     color: var(--green);
     padding-left: 5px;
 }
-
-#menu-toggle:checked ~ .mobile-nav {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-    transform: translateY(0);
-}
-
 
 /* HERO */
 
@@ -195,7 +167,7 @@ a {
     max-width: 590px;
     font-size: 15px;
     line-height: 1.9;
-    color: #d6ded4;
+    color: #D4C7B4;
     margin-bottom: 32px;
 }
 
@@ -213,7 +185,7 @@ a {
 }
 
 .hero-button:hover {
-    background: white;
+    background: #F1E0CE;
     gap: 35px;
 }
 
@@ -223,7 +195,7 @@ a {
     left: 9%;
     right: 9%;
     padding: 18px 0;
-    border-top: 1px solid rgba(232, 220, 197, 0.25);
+    border-top: 1px solid rgba(241, 224, 206, 0.25);
 
     display: flex;
     justify-content: space-between;
@@ -320,7 +292,7 @@ a {
 
 .skills-section {
     padding: 90px 9%;
-    background: #e3e8e1;
+    background: #D4C7B4;
 }
 
 .skills-heading {
@@ -432,7 +404,7 @@ a {
 .closing-section {
     padding: 85px 8%;
     background: var(--green);
-    color: white;
+    color: #F1E0CE;
     text-align: center;
 }
 
@@ -454,7 +426,7 @@ a {
 
 .closing-section p {
     font-size: 14px;
-    color: #e0e7dd;
+    color: #D4C7B4;
     margin-bottom: 30px;
 }
 
@@ -470,7 +442,7 @@ a {
 }
 
 .closing-button:hover {
-    background: white;
+    background: #F1E0CE;
 }
 
 
@@ -478,8 +450,8 @@ a {
 
 .footer {
     padding: 23px 9%;
-    background: #383838;
-    color: white;
+    background: #2D2D25;
+    color: #F1E0CE;
 
     display: flex;
     justify-content: space-between;

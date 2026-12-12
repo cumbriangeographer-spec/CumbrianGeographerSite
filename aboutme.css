@@ -4,14 +4,14 @@
 ======================================== */
 
 :root {
-    --forest: #27403c;
-    --green: #2d7046;
-    --cream: #e8dcc5;
-    --light: #f0f1ed;
-    --muted: #a9b7a6;
-    --terracotta: #c98e70;
-    --text: #414b43;
-    --line: rgba(39, 64, 60, 0.2);
+    --forest: #2D2D25;
+    --green: #854627;
+    --cream: #F1E0CE;
+    --light: #F1E0CE;
+    --muted: #D4C7B4;
+    --terracotta: #B48954;
+    --text: #2D2D25;
+    --line: rgba(45, 45, 37, 0.2);
 }
 
 * {
@@ -157,7 +157,7 @@ img {
     flex-direction: column;
     gap: 18px;
     background: var(--cream);
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 12px 25px rgba(45, 45, 37, 0.15);
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -230,7 +230,7 @@ img {
     max-width: 440px;
     font-size: 16px;
     line-height: 1.9;
-    color: #d6ded4;
+    color: #D4C7B4;
     margin-bottom: 38px;
 }
 
@@ -312,7 +312,7 @@ img {
 }
 
 .hero-bottom {
-    border-top: 1px solid rgba(232, 220, 197, 0.25);
+    border-top: 1px solid rgba(241, 224, 206, 0.25);
     padding: 18px 0;
     display: flex;
     justify-content: space-between;
@@ -386,7 +386,7 @@ img {
 .story-section {
     display: grid;
     grid-template-columns: 0.85fr 1fr;
-    background: #e3e8e1;
+    background: #D4C7B4;
 }
 
 .story-image {
@@ -505,7 +505,7 @@ img {
     position: relative;
     min-height: 310px;
     padding: 30px;
-    background: #e3e8e1;
+    background: #D4C7B4;
     display: flex;
     flex-direction: column;
     transition: transform 0.3s ease;
@@ -558,7 +558,7 @@ img {
 }
 
 .featured-card p {
-    color: #d6ded4;
+    color: #D4C7B4;
 }
 
 .card-bottom {
@@ -597,7 +597,7 @@ img {
     padding: 20px 25px;
     display: flex;
     justify-content: space-between;
-    background: rgba(39, 64, 60, 0.88);
+    background: rgba(45, 45, 37, 0.88);
     color: var(--cream);
     font-size: 9px;
     letter-spacing: 1.5px;
@@ -666,7 +666,7 @@ img {
 
 .credentials-section {
     padding: 110px 9%;
-    background: #e3e8e1;
+    background: #D4C7B4;
 }
 
 .credentials-heading {
@@ -734,7 +734,7 @@ img {
 
 .qualification div span {
     font-size: 11px;
-    color: #748077;
+    color: #7B7458;
 }
 
 
@@ -775,7 +775,7 @@ img {
 
 .dbs-card p {
     font-size: 13px;
-    color: #d6ded4;
+    color: #D4C7B4;
     margin-bottom: 25px;
 }
 
@@ -795,7 +795,7 @@ img {
 
 .closing-section {
     background: var(--green);
-    color: white;
+    color: #F1E0CE;
     text-align: center;
     padding: 100px 8%;
 }
@@ -817,7 +817,7 @@ img {
 
 .closing-section p {
     font-size: 14px;
-    color: #e0e7dd;
+    color: #D4C7B4;
     margin-bottom: 35px;
 }
 
@@ -835,7 +835,7 @@ img {
 }
 
 .closing-button:hover {
-    background: white;
+    background: #F1E0CE;
     gap: 40px;
 }
 
@@ -849,8 +849,8 @@ img {
 ======================================== */
 
 .footer {
-    background: #383838;
-    color: white;
+    background: #2D2D25;
+    color: #F1E0CE;
     padding: 25px 7%;
 }
 

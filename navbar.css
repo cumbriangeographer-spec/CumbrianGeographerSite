@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Poiret+One&family=Shadows+Into+Light&display=swap');
+
 /* Shared header and animated menu used on every page. */
 .navbar {
     align-items: center;
@@ -49,7 +51,10 @@
     overflow-y: auto;
     padding: 28px;
     gap: 17px;
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 12px 25px rgba(45, 45, 37, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
     transform: translateY(-12px);
     clip-path: inset(0 0 100% 0);
     transition: clip-path 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease,
@@ -65,7 +70,15 @@
     transition: opacity 0.25s ease, transform 0.3s ease, color 0.2s ease;
 }
 
+.mobile-nav a:hover {
+    color: var(--terracotta);
+    padding-left: 0;
+}
+
 #menu-toggle:checked ~ .mobile-nav {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
     transform: translateY(0);
     clip-path: inset(0);
 }
@@ -91,4 +104,17 @@
 
 @media (prefers-reduced-motion: reduce) {
     .menu-icon span, .mobile-nav, .mobile-nav a { transition-duration: 0.01ms !important; }
+}
+
+/* Shared typography */
+body, body * {
+    font-family: 'Poiret One', sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6, blockquote {
+    font-family: 'Indie Flower', cursive !important;
+}
+
+.navbar .mobile-nav a {
+    font-family: 'Shadows Into Light', cursive !important;
 }
