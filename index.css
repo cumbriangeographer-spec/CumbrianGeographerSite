@@ -90,7 +90,7 @@ body {
 
     color: var(--cream);
     font-family: Arial, sans-serif;
-    font-size: 9px;
+    font-size: 14px;
     letter-spacing: 2px;
 
     transition: 0.3s ease;
@@ -111,7 +111,7 @@ body {
 
 .identity-text p {
     font-family: Arial, sans-serif;
-    font-size: 15px;
+    font-size: 16px;
     letter-spacing: 2px;
     color: var(--terracotta);
 }
@@ -126,7 +126,7 @@ body {
     color: var(--cream);
     text-decoration: none;
     font-family: Arial, sans-serif;
-    font-size: 12px;
+    font-size: 14px;
     letter-spacing: 1px;
     transition: 0.3s;
 }
@@ -234,7 +234,7 @@ body {
     text-decoration: none;
 
     font-family: Arial, sans-serif;
-    font-size: 13px;
+    font-size: 14px;
     letter-spacing: 1px;
 
     opacity: 0;
@@ -286,7 +286,7 @@ body {
     gap: 12px;
 
     font-family: Arial, sans-serif;
-    font-size: 10px;
+    font-size: 14px;
     letter-spacing: 3px;
     color: var(--muted);
 
@@ -342,7 +342,7 @@ h1 span {
 .description {
     max-width: 390px;
     font-family: Arial, sans-serif;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.9;
     color: var(--cream);
     opacity: 0.8;
@@ -362,7 +362,7 @@ h1 span {
     text-decoration: none;
 
     font-family: Arial, sans-serif;
-    font-size: 11px;
+    font-size: 14px;
     letter-spacing: 2px;
 
     transition: 0.3s ease;
@@ -390,7 +390,7 @@ h1 span {
     gap: 8px;
 
     font-family: Arial, sans-serif;
-    font-size: 10px;
+    font-size: 14px;
     letter-spacing: 2px;
     color: var(--muted);
     opacity: 0.8;
@@ -409,7 +409,7 @@ h1 span {
 
     color: var(--terracotta);
     font-family: Arial, sans-serif;
-    font-size: 10px;
+    font-size: 14px;
     letter-spacing: 2px;
 }
 
@@ -423,7 +423,7 @@ h1 span {
     justify-content: space-between;
 
     font-family: Arial, sans-serif;
-    font-size: 9px;
+    font-size: 14px;
     letter-spacing: 2px;
 
     color: var(--cream);
@@ -467,7 +467,7 @@ h1 span {
     }
 
     .identity-text p {
-        font-size: 8px;
+        font-size: 14px;
         letter-spacing: 1px;
     }
 
@@ -499,7 +499,7 @@ h1 span {
     }
 
     .hero-footer {
-        font-size: 7px;
+        font-size: 14px;
         letter-spacing: 1px;
     }
 }
@@ -564,7 +564,7 @@ h1 span {
     display: block;
 
     font-family: Arial, sans-serif;
-    font-size: 10px;
+    font-size: 14px;
     letter-spacing: 3px;
 
     color: #B48954;
@@ -628,7 +628,7 @@ h1 span {
     text-decoration: none;
 
     font-family: Arial, sans-serif;
-    font-size: 11px;
+    font-size: 14px;
     letter-spacing: 2px;
 
     transition: 0.3s ease;
@@ -661,7 +661,7 @@ h1 span {
     }
 
     .tutoring-intro p:not(.intro-subheading) {
-        font-size: 14px;
+        font-size: 16px;
         line-height: 1.8;
     }
 

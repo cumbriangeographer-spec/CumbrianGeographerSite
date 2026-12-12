@@ -72,7 +72,7 @@ a {
 .identity-text p {
     margin-top: 7px;
     color: var(--terracotta);
-    font-size: 11px;
+    font-size: 14px;
     letter-spacing: 2px;
 }
 
@@ -120,7 +120,7 @@ a {
 
 .mobile-nav a {
     color: var(--forest);
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .mobile-nav a:hover {
@@ -140,7 +140,7 @@ a {
 
 .eyebrow {
     display: block;
-    font-size: 10px;
+    font-size: 14px;
     letter-spacing: 2.5px;
     font-weight: bold;
 }
@@ -165,7 +165,7 @@ a {
 
 .hero > p {
     max-width: 590px;
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.9;
     color: #D4C7B4;
     margin-bottom: 32px;
@@ -178,7 +178,7 @@ a {
     padding: 15px 22px;
     background: var(--cream);
     color: var(--forest);
-    font-size: 10px;
+    font-size: 14px;
     font-weight: bold;
     letter-spacing: 1.5px;
     transition: 0.3s;
@@ -201,7 +201,7 @@ a {
     justify-content: space-between;
 
     color: var(--muted);
-    font-size: 9px;
+    font-size: 14px;
     letter-spacing: 2px;
 }
 
@@ -224,7 +224,7 @@ a {
 
 .section-label p {
     margin-top: 10px;
-    font-size: 9px;
+    font-size: 14px;
     letter-spacing: 1.5px;
 }
 
@@ -251,7 +251,7 @@ a {
 
 .section-content > p {
     max-width: 750px;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.95;
     margin-bottom: 22px;
 }
@@ -283,7 +283,7 @@ a {
 }
 
 .experience p {
-    font-size: 11px;
+    font-size: 14px;
     color: var(--muted);
 }
 
@@ -318,7 +318,7 @@ a {
 
 .skills-heading > p {
     max-width: 550px;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.9;
 }
 
@@ -357,7 +357,7 @@ a {
 }
 
 .skill p {
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.7;
 }
 
@@ -393,7 +393,7 @@ a {
 }
 
 .personal-content p {
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.95;
     margin-bottom: 20px;
 }
@@ -425,7 +425,7 @@ a {
 }
 
 .closing-section p {
-    font-size: 14px;
+    font-size: 16px;
     color: #D4C7B4;
     margin-bottom: 30px;
 }
@@ -435,7 +435,7 @@ a {
     padding: 15px 25px;
     background: var(--cream);
     color: var(--forest);
-    font-size: 10px;
+    font-size: 14px;
     font-weight: bold;
     letter-spacing: 1.5px;
     transition: 0.3s;
@@ -458,12 +458,12 @@ a {
     align-items: center;
     gap: 20px;
 
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .footer a {
     color: var(--cream);
-    font-size: 9px;
+    font-size: 14px;
     letter-spacing: 1.5px;
 }
 
@@ -516,7 +516,7 @@ a {
     }
 
     .identity-text p {
-        font-size: 9px;
+        font-size: 14px;
         letter-spacing: 1px;
     }
 
@@ -536,13 +536,13 @@ a {
     }
 
     .hero > p {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .hero-bottom {
         left: 7%;
         right: 7%;
-        font-size: 7px;
+        font-size: 14px;
         letter-spacing: 1px;
     }
 
