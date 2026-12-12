@@ -476,8 +476,9 @@ h1 span {
     }
 
     .mobile-nav {
-        top: 65px;
-        width: 220px;
+        top: 100%;
+        right: 6%;
+        width: min(270px, 88vw);
     }
 
     .hero-content {
