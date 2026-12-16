@@ -93,13 +93,47 @@
 #menu-toggle:checked ~ .mobile-nav a:nth-child(7) { transition-delay: 0.29s; }
 
 @media (max-width: 650px) {
-    .navbar { min-height: 92px; padding: 16px 6%; }
+    html { overflow-x: hidden; }
+    body { overflow-x: hidden; }
+    img { max-width: 100%; }
+
+    .navbar {
+        min-height: 0;
+        padding: 14px 6%;
+        gap: 12px;
+    }
+
+    .navbar .identity {
+        min-width: 0;
+        flex: 1 1 auto;
+        gap: 10px;
+    }
+
+    .navbar .identity-text { min-width: 0; }
+    .navbar .identity-text h2 {
+        font-size: clamp(14px, 4vw, 18px);
+        line-height: 1.15;
+        letter-spacing: 0;
+        overflow-wrap: anywhere;
+    }
+    .navbar .identity-text p {
+        font-size: 14px;
+        line-height: 1.25;
+        letter-spacing: 0.3px;
+        overflow-wrap: anywhere;
+    }
+
+    .menu-icon { width: 30px; height: 24px; }
     .hero > .navbar { margin: -25px -7% 0; }
-    .identity { gap: 12px; }
-    .identity img, .profile-image { width: 58px; height: 58px; }
-    .identity-text h2 { font-size: 16px; }
-    .identity-text p { font-size: 14px; letter-spacing: 1px; }
-    .mobile-nav { right: 6%; }
+    .navbar .identity img, .navbar .identity .profile-image { width: 52px; height: 52px; }
+    .mobile-nav { right: 6%; width: min(320px, 88vw); }
+
+    .hero-footer, .hero-bottom, .image-caption, .process-image-caption,
+    .contact-footer {
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        line-height: 1.5;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {

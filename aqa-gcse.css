@@ -526,12 +526,12 @@ a {
     }
 
     .hero {
-        padding: 75px 7% 90px;
-        min-height: 550px;
+        padding: 64px 7% 32px;
+        min-height: 0;
     }
 
     .hero h1 {
-        font-size: 58px;
+        font-size: clamp(42px, 13vw, 58px);
         letter-spacing: -2px;
     }
 
@@ -540,10 +540,12 @@ a {
     }
 
     .hero-bottom {
-        left: 7%;
-        right: 7%;
+        position: static;
+        margin-top: 36px;
         font-size: 14px;
         letter-spacing: 1px;
+        flex-wrap: wrap;
+        gap: 8px 18px;
     }
 
     .examiner-section {

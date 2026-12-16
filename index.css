@@ -451,6 +451,12 @@ h1 span {
 
     .hero {
         padding: 25px 7%;
+        min-height: 100svh;
+    }
+
+    .hero::before {
+        opacity: 0.07;
+        background-size: 75% auto;
     }
 
     .profile-image {
@@ -482,8 +488,12 @@ h1 span {
     }
 
     .hero-content {
-        padding: 90px 0;
+        width: 100%;
+        max-width: 100%;
+        padding: clamp(55px, 12vh, 90px) 0;
     }
+
+    .description { max-width: 100%; }
 
     h1 {
         font-size: clamp(45px, 12vw, 65px);
@@ -501,7 +511,10 @@ h1 span {
     .hero-footer {
         font-size: 14px;
         letter-spacing: 1px;
+        line-height: 1.5;
     }
+
+    .cta-button { max-width: 100%; flex-wrap: wrap; }
 }
 
 /* ACCESSIBILITY */
@@ -649,7 +662,7 @@ h1 span {
 @media (max-width: 600px) {
 
     .tutoring-intro {
-        padding: 75px 7%;
+        padding: 60px 7%;
     }
 
     .tutoring-intro h2 {
