@@ -10,15 +10,21 @@
 .hero > .navbar { margin: -40px -9% 0; }
 
 .menu-icon {
-    width: 34px;
-    height: 26px;
+    width: 44px;
+    height: 44px;
     flex-shrink: 0;
+    color: var(--cream);
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
 }
 
 #menu-toggle {
     position: absolute;
+    display: block;
     width: 1px;
     height: 1px;
+    opacity: 0;
     overflow: hidden;
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
@@ -26,26 +32,27 @@
 
 .menu-icon span,
 .menu-icon span:nth-child(2) {
-    width: 100%;
+    width: 28px;
     height: 2px;
     border-radius: 2px;
     align-self: auto;
     transition: transform 0.3s ease, opacity 0.25s ease;
 }
 
-#menu-toggle:checked + .menu-icon span:nth-child(1) { transform: translateY(12px) rotate(45deg); }
+#menu-toggle:checked + .menu-icon span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
 #menu-toggle:checked + .menu-icon span:nth-child(2) { opacity: 0; transform: none; }
-#menu-toggle:checked + .menu-icon span:nth-child(3) { transform: translateY(-12px) rotate(-45deg); }
+#menu-toggle:checked + .menu-icon span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
 #menu-toggle:focus-visible + .menu-icon,
 .navbar a:focus-visible {
-    outline: 2px solid var(--terracotta);
+    outline: 2px solid currentColor;
     outline-offset: 5px;
 }
 
 .mobile-nav {
     top: 100%;
     right: 9%;
+    z-index: 11;
     width: min(270px, 88vw);
     max-height: min(75vh, 520px);
     overflow-y: auto;
@@ -123,10 +130,25 @@
         overflow-wrap: anywhere;
     }
 
-    .menu-icon { width: 30px; height: 24px; }
+    .menu-icon { width: 44px; height: 44px; }
     .hero > .navbar { margin: -25px -7% 0; }
     .navbar .identity img, .navbar .identity .profile-image { width: 52px; height: 52px; }
-    .mobile-nav { right: 6%; width: min(320px, 88vw); }
+    .mobile-nav {
+        right: 6%;
+        width: min(320px, 88vw);
+        max-height: min(70vh, 560px);
+        max-height: min(70dvh, 560px);
+        padding: 20px;
+        gap: 4px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .mobile-nav a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        line-height: 1.35;
+    }
 
     .hero-footer, .hero-bottom, .image-caption, .process-image-caption,
     .contact-footer {
