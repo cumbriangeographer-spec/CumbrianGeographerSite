@@ -82,6 +82,11 @@
     padding-left: 0;
 }
 
+.mobile-nav a[aria-current="page"] {
+    color: var(--terracotta);
+    font-weight: 600;
+}
+
 #menu-toggle:checked ~ .mobile-nav {
     opacity: 1;
     visibility: visible;

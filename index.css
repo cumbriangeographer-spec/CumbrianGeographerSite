@@ -1,7 +1,8 @@
 
 /* COLOUR PALETTE */
 :root {
-    --green: #2D2D25;
+    --forest: #2D2D25;
+    --green: #854627;
     --cream: #F1E0CE;
     --terracotta: #854627;
     --gold: #B48954;
@@ -20,7 +21,7 @@ html {
 }
 
 body {
-    background: var(--green);
+    background: var(--forest);
     color: var(--cream);
     font-family: Georgia, serif;
 }
@@ -33,7 +34,7 @@ body {
     padding: 40px 9%;
     display: flex;
     flex-direction: column;
-    background-color: var(--green);
+    background-color: var(--forest);
     isolation: isolate;
 }
 
@@ -230,7 +231,7 @@ body {
 
 /* MENU LINKS */
 .mobile-nav a {
-    color: var(--green);
+    color: var(--forest);
     text-decoration: none;
 
     font-family: Arial, sans-serif;
@@ -370,7 +371,7 @@ h1 span {
 
 .cta-button:hover {
     background: var(--cream);
-    color: var(--green);
+    color: var(--forest);
     transform: translateY(-4px);
 }
 
