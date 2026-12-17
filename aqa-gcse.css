@@ -5,7 +5,7 @@
     --cream: #F1E0CE;
     --light: #F1E0CE;
     --muted: #D4C7B4;
-    --terracotta: #B48954;
+    --terracotta: #854627;
     --text: #2D2D25;
     --line: rgba(45, 45, 37, 0.18);
 }
@@ -71,7 +71,7 @@ a {
 
 .identity-text p {
     margin-top: 7px;
-    color: var(--terracotta);
+    color: var(--muted);
     font-size: 14px;
     letter-spacing: 2px;
 }
@@ -273,7 +273,7 @@ a {
 .experience-number {
     font-family: Georgia, serif;
     font-size: 55px;
-    color: var(--terracotta);
+    color: var(--cream);
     line-height: 1;
 }
 

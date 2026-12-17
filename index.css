@@ -3,7 +3,7 @@
 :root {
     --green: #2D2D25;
     --cream: #F1E0CE;
-    --terracotta: #B48954;
+    --terracotta: #854627;
     --gold: #B48954;
     --muted: #D4C7B4;
 }
@@ -113,7 +113,7 @@ body {
     font-family: Arial, sans-serif;
     font-size: 16px;
     letter-spacing: 2px;
-    color: var(--terracotta);
+    color: var(--muted);
 }
 
 /* DESKTOP NAV */
@@ -132,7 +132,7 @@ body {
 }
 
 .desktop-nav a:hover {
-    color: var(--terracotta);
+    color: var(--muted);
 }
 
 /* HAMBURGER */
@@ -309,7 +309,7 @@ h1 {
 }
 
 h1 span {
-    color: var(--terracotta);
+    color: var(--muted);
 }
 
 /* DECORATIVE LINES */
@@ -345,7 +345,7 @@ h1 span {
     font-size: 16px;
     line-height: 1.9;
     color: var(--cream);
-    opacity: 0.8;
+    opacity: 0.9;
     margin-bottom: 35px;
 }
 
@@ -376,7 +376,7 @@ h1 span {
 
 .cta-button span {
     font-size: 19px;
-    color: var(--terracotta);
+    color: var(--cream);
 }
 
 /* COORDINATES */
@@ -393,7 +393,7 @@ h1 span {
     font-size: 14px;
     letter-spacing: 2px;
     color: var(--muted);
-    opacity: 0.8;
+    opacity: 0.95;
 }
 
 /* COMPASS */
@@ -407,7 +407,7 @@ h1 span {
     align-items: center;
     gap: 5px;
 
-    color: var(--terracotta);
+    color: var(--muted);
     font-family: Arial, sans-serif;
     font-size: 14px;
     letter-spacing: 2px;
@@ -427,7 +427,7 @@ h1 span {
     letter-spacing: 2px;
 
     color: var(--cream);
-    opacity: 0.6;
+    opacity: 0.9;
 }
 
 /* TABLET */
@@ -455,8 +455,16 @@ h1 span {
     }
 
     .hero::before {
-        opacity: 0.07;
-        background-size: 75% auto;
+        opacity: 1;
+        background:
+            radial-gradient(ellipse at 88% 14%, rgba(180, 137, 84, 0.17), transparent 40%),
+            radial-gradient(ellipse at 8% 84%, rgba(123, 116, 88, 0.2), transparent 38%),
+            repeating-radial-gradient(
+                ellipse at 100% 20%,
+                transparent 0 24px,
+                rgba(241, 224, 206, 0.055) 25px 26px,
+                transparent 27px 46px
+            );
     }
 
     .profile-image {
@@ -580,7 +588,7 @@ h1 span {
     font-size: 14px;
     letter-spacing: 3px;
 
-    color: #B48954;
+    color: #854627;
     margin-bottom: 22px;
 }
 
@@ -649,7 +657,7 @@ h1 span {
 
 .intro-link span {
     font-size: 18px;
-    color: #B48954;
+    color: #854627;
 }
 
 .intro-link:hover {

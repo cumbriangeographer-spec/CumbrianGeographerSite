@@ -6,7 +6,7 @@
 :root {
     --green: #2D2D25;
     --cream: #F1E0CE;
-    --terracotta: #B48954;
+    --terracotta: #854627;
     --background: #F1E0CE;
     --text: #2D2D25;
     --white: #F1E0CE;
@@ -496,7 +496,7 @@ body {
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-    color: #7B7458;
+    color: #854627;
 }
 
 /* =========================================
@@ -524,7 +524,7 @@ body {
 }
 
 .submit-button span {
-    color: var(--terracotta);
+    color: var(--cream);
     font-size: 19px;
 }
 
@@ -540,7 +540,7 @@ body {
     font-family: Arial, sans-serif;
     font-size: 14px;
     line-height: 1.6;
-    color: #7B7458;
+    color: #854627;
 }
 
 /* =========================================
@@ -563,13 +563,13 @@ body {
 }
 
 .contact-footer a {
-    color: var(--terracotta);
+    color: var(--cream);
     text-decoration: none;
     transition: 0.3s;
 }
 
 .contact-footer a:hover {
-    color: var(--cream);
+    color: var(--muted);
 }
 
 /* =========================================
