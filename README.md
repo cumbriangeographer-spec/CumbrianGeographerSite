@@ -1,4 +1,4 @@
-# Will Natrass — Geography Tutoring Website
+# Will Nattrass — Geography Tutoring Website
 
 Live site: `https://cumbriangeographer.co.uk`
 
